@@ -36,6 +36,7 @@ Este repositorio contiene el código de la landing page interactiva desarrollada
 
 ```text
 trapo-y-ternura/
-├── index.html          # Página principal completa del MVP
+├── img/                # Carpeta de imágenes (logo, equipo y galería de peluches)
 ├── README.md           # Documentación del proyecto
-└── img/                # Carpeta de imágenes (logo, equipo y galería de peluches)
+└── index.html          # Página principal completa del MVP
+
