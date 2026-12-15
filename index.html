@@ -53,9 +53,9 @@
                 <!-- Logotipo Nuevo: Cabeza de Oso con orejas a rejilla, ojo botón y ojo X -->
                 <a href="#" class="flex items-center gap-2.5 lg:gap-3 shrink-0 whitespace-nowrap group">
                     <div class="w-11 h-11 lg:w-12 lg:h-12 rounded-2xl bg-white border border-brand-secondary/90 flex items-center justify-center shrink-0 shadow-xs p-1 group-hover:scale-105 transition-transform">
-                        <!-- Imagen opcional logo.png con respaldo automático al SVG nítido del oso -->
+                        <!-- Logotipo desde img/logo.png con respaldo automático al SVG del oso -->
                         <img
-                            src="logo.png"
+                            src="img/logo.png"
                             alt="Logotipo Trapo & Ternura"
                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                             class="w-full h-full object-contain"
@@ -134,7 +134,7 @@
                     <a href="#talleres" class="whitespace-nowrap px-4 lg:px-5 py-2.5 rounded-xl text-xs lg:text-sm font-semibold text-white bg-brand-primary hover:bg-brand-primaryDark shadow-sm transition-all">
                         Ver talleres
                     </a>
-                    <a href="#recogida" class="whitespace-nowrap px-3.5 lg:px-5 py-2.5 rounded-xl text-xs lg:text-sm font-semibold text-brand-primary bg-brand-secondary/75 hover:bg-brand-secondary transition-colors">
+                    <a href="#recogida" class="whitespace-nowrap px-3.5 lg:px-5 py-2.5 rounded-xl text-xs lg:text-sm font-semibold text-brand-primary bg-white border-2 border-brand-primary hover:bg-brand-secondary/50 transition-colors">
                         Pedir recogida
                     </a>
                 </div>
@@ -331,12 +331,18 @@
 
             <!-- Grid estilo Polaroid / Apuntes de Taller -->
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7" id="gallery-grid">
-                <!-- Foto 1: Oso Bruno -->
+                <!-- Foto 1: Oso Bruno (img/peluche-1.jpg) -->
                 <article onclick="openPhotoModal('bruno')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:-rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
                     <div>
-                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
-                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 1 · Franela</span>
-                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 z-10 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 1 · Franela</span>
+                            <img
+                                src="img/peluche-1.jpg"
+                                alt="Oso Bruno hecho con camisa de franela reciclada"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            >
+                            <svg style="display:none;" class="w-full h-full p-4 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <defs>
                                     <pattern id="plaid-bruno" width="16" height="16" patternUnits="userSpaceOnUse">
                                         <rect width="16" height="16" fill="#d9dfe6"/>
@@ -379,17 +385,23 @@
                         </div>
                     </div>
                     <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
-                        <span>Ver antes y después</span>
+                        <span>Ver foto y detalles</span>
                         <span class="group-hover:translate-x-1 transition-transform">→</span>
                     </div>
                 </article>
 
-                <!-- Foto 2: Conejo Lula -->
+                <!-- Foto 2: Conejo Lula (img/peluche-2.jpg) -->
                 <article onclick="openPhotoModal('lula')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
                     <div>
-                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
-                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 2 · Pijama bebé</span>
-                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 z-10 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 2 · Pijama bebé</span>
+                            <img
+                                src="img/peluche-2.jpg"
+                                alt="Conejo Lula hecho con pijama de algodón reciclado"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            >
+                            <svg style="display:none;" class="w-full h-full p-4 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <defs>
                                     <pattern id="stripes-lula" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
                                         <rect width="10" height="10" fill="#ffffff"/>
@@ -426,17 +438,23 @@
                         </div>
                     </div>
                     <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
-                        <span>Ver antes y después</span>
+                        <span>Ver foto y detalles</span>
                         <span class="group-hover:translate-x-1 transition-transform">→</span>
                     </div>
                 </article>
 
-                <!-- Foto 3: Ballena Nube -->
+                <!-- Foto 3: Ballena Nube (img/peluche-3.jpg) -->
                 <article onclick="openPhotoModal('nube')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:-rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
                     <div>
-                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
-                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 3 · Vaquero</span>
-                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 z-10 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 3 · Vaquero</span>
+                            <img
+                                src="img/peluche-3.jpg"
+                                alt="Ballena Nube hecha con vaqueros y camiseta marinera reciclados"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            >
+                            <svg style="display:none;" class="w-full h-full p-4 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <defs>
                                     <pattern id="denim-nube" width="8" height="8" patternUnits="userSpaceOnUse">
                                         <rect width="8" height="8" fill="#163f7e" fill-opacity="0.88"/>
@@ -470,17 +488,23 @@
                         </div>
                     </div>
                     <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
-                        <span>Ver antes y después</span>
+                        <span>Ver foto y detalles</span>
                         <span class="group-hover:translate-x-1 transition-transform">→</span>
                     </div>
                 </article>
 
-                <!-- Foto 4: Perro Toby -->
+                <!-- Foto 4: Perro Toby (img/peluche-4.jpg) -->
                 <article onclick="openPhotoModal('toby')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
                     <div>
-                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
-                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 4 · Lana</span>
-                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 z-10 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 4 · Lana</span>
+                            <img
+                                src="img/peluche-4.jpg"
+                                alt="Perro Toby hecho con jersey de lana reciclado"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            >
+                            <svg style="display:none;" class="w-full h-full p-4 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <defs>
                                     <pattern id="knit-toby" width="14" height="14" patternUnits="userSpaceOnUse">
                                         <rect width="14" height="14" fill="#d9dfe6"/>
@@ -517,7 +541,7 @@
                         </div>
                     </div>
                     <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
-                        <span>Ver antes y después</span>
+                        <span>Ver foto y detalles</span>
                         <span class="group-hover:translate-x-1 transition-transform">→</span>
                     </div>
                 </article>
@@ -542,6 +566,21 @@
                 <p>
                     Impulsados por la asignatura de Modelo de Negocios, decidimos crear Trapo & Ternura. Queríamos que cualquier persona pudiera darnos su ropa en casa o venir a pasar una tarde tranquila aprendiendo a convertir una prenda querida en un peluche para toda la vida.
                 </p>
+
+                <!-- Fotografía real del equipo desde img/equipo.jpg (se oculta limpiamente si no está en la carpeta) -->
+                <figure id="team-photo-wrapper" class="pt-4">
+                    <div class="overflow-hidden rounded-2xl border border-brand-primary/15 bg-white shadow-xs">
+                        <img
+                            src="img/equipo.jpg"
+                            alt="Los 4 estudiantes de Ingeniería Informática fundadores de Trapo & Ternura"
+                            onerror="document.getElementById('team-photo-wrapper').style.display='none';"
+                            class="w-full max-h-[380px] object-cover object-center"
+                        >
+                    </div>
+                    <figcaption class="text-xs text-center text-brand-ink/65 mt-2.5">
+                        Los cuatro en clase, antes de cambiar los portátiles por las máquinas de coser.
+                    </figcaption>
+                </figure>
             </div>
 
             <div class="pt-8 flex flex-wrap justify-center gap-3">
@@ -848,15 +887,15 @@
             <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-white/15">
                 <div class="md:col-span-5 space-y-4">
                     <div class="flex items-center gap-3">
-                        <!-- Nuevo logotipo oso también en el pie de página -->
+                        <!-- Logotipo desde img/logo.png con respaldo SVG en el pie de página -->
                         <div class="w-11 h-11 rounded-2xl bg-white flex items-center justify-center p-1 shrink-0">
-                            <svg class="w-full h-full" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Oso Trapo & Ternura">
-                                <defs>
-                                    <clipPath id="footer-left-ear-clip">
-                                        <circle cx="46" cy="54" r="32"/>
-                                    </clipPath>
-                                    <clipPath id="footer-right-ear-clip">
-                                        <circle cx="154" cy="54" r="32"/>
+                            <img
+                                src="img/logo.png"
+                                alt="Logotipo Trapo & Ternura"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                                class="w-full h-full object-contain"
+                            >
+                            <svg style="display:none;" class="w-full h-full" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Oso Trapo & Ternura">
                                     </clipPath>
                                 </defs>
                                 <g clip-path="url(#footer-left-ear-clip)">
@@ -1045,8 +1084,8 @@
 
     <!-- ================= MODAL DETALLE DE FOTO (ANTES Y DESPUÉS) ================= -->
     <div id="photo-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-ink/60 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="photo-modal-title">
-        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-brand-secondary relative animate-fade-in">
-            <button type="button" id="close-photo-modal-btn" aria-label="Cerrar detalle de foto" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-brand-secondary/60 text-brand-primary hover:bg-brand-secondary flex items-center justify-center transition-colors">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-brand-secondary relative animate-fade-in max-h-[92vh] overflow-y-auto">
+            <button type="button" id="close-photo-modal-btn" aria-label="Cerrar detalle de foto" class="absolute top-5 right-5 z-10 w-9 h-9 rounded-xl bg-brand-secondary/60 text-brand-primary hover:bg-brand-secondary flex items-center justify-center transition-colors">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
                 </svg>
@@ -1059,7 +1098,18 @@
                 Nombre del peluche
             </h3>
 
-            <div class="mt-5 space-y-4 text-sm">
+            <!-- Imagen ampliada en el modal desde img/peluche-X.jpg -->
+            <div id="photo-modal-img-box" class="mt-4 rounded-2xl overflow-hidden border border-brand-secondary bg-brand-secondary/30 max-h-60 flex items-center justify-center">
+                <img
+                    id="photo-modal-img"
+                    src=""
+                    alt=""
+                    onerror="document.getElementById('photo-modal-img-box').style.display='none';"
+                    class="w-full h-56 object-cover"
+                >
+            </div>
+
+            <div class="mt-4 space-y-3.5 text-sm">
                 <div class="p-4 rounded-2xl bg-brand-secondary/40 border border-brand-secondary">
                     <p class="text-xs font-bold uppercase tracking-wider text-brand-primary/75 mb-1">Qué prenda era antes</p>
                     <p id="photo-modal-before" class="text-brand-ink/85 leading-relaxed"></p>
@@ -1089,9 +1139,10 @@
 
     <!-- ================= JAVASCRIPT INTERACTIVO ================= -->
     <script>
-        // Datos de la galería de fotos (antes y después)
+        // Datos de la galería de fotos (antes y después) enlazados a img/
         const photosData = {
             bruno: {
+                img: 'img/peluche-1.jpg',
                 tag: 'Camisa de franela de cuadros',
                 title: 'Oso «Bruno» (32 cm)',
                 before: 'Una camisa de cuadros de franela que perteneció al abuelo de Marta y llevaba años doblada en una caja. Tenía los puños desgastados, pero el cuerpo de la tela estaba súper suave.',
@@ -1100,6 +1151,7 @@
                 level: 'Taller recomendado: Osito Recuerdo Clásico'
             },
             lula: {
+                img: 'img/peluche-2.jpg',
                 tag: 'Pijama de algodón de bebé',
                 title: 'Conejo «Lula» (28 cm)',
                 before: 'El primer pijama de rayas azul claro y blanco de Leo, que ya se había quedado pequeño pero sus padres querían conservar como recuerdo en su habitación.',
@@ -1108,6 +1160,7 @@
                 level: 'Taller recomendado: Conejo Orejas Largas'
             },
             nube: {
+                img: 'img/peluche-3.jpg',
                 tag: 'Vaqueros rotos + Camiseta marinera',
                 title: 'Ballena «Nube» (38 cm)',
                 before: 'Unos pantalones vaqueros desgastados recogidos en nuestra ruta semanal por Benimaclet combinados con una camiseta de rayas del banco textil del taller.',
@@ -1116,6 +1169,7 @@
                 level: 'Taller recomendado: Ballena de Pana & Vaquero'
             },
             toby: {
+                img: 'img/peluche-4.jpg',
                 tag: 'Jersey de lana encogido',
                 title: 'Perro «Toby» (30 cm)',
                 before: 'Un jersey de lana azul marino de Carlos que encogió tras un lavado accidental. Aunque ya no servía para vestir, el punto trenzado tenía una textura muy cálida.',
@@ -1130,6 +1184,12 @@
         window.openPhotoModal = function(key) {
             const item = photosData[key];
             if (!item) return;
+
+            const imgBox = document.getElementById('photo-modal-img-box');
+            const imgEl = document.getElementById('photo-modal-img');
+            imgBox.style.display = 'flex';
+            imgEl.src = item.img;
+            imgEl.alt = item.title;
 
             document.getElementById('photo-modal-tag').textContent = item.tag;
             document.getElementById('photo-modal-title').textContent = item.title;
