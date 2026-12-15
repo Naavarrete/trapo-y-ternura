@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trapo & Ternura | Convierte tus prendas con historia en un peluche único</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#163f7e',
+                            primaryDark: '#0f2d5c',
+                            primaryLight: '#2356a4',
+                            secondary: '#d9dfe6',
+                            secondaryLight: '#eef1f5',
+                            ink: '#132238',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Fraunces', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Detalles sutiles de costura y animaciones suaves */
+        .stitch-card {
+            border: 1.5px dashed rgba(22, 63, 126, 0.28);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-ink font-sans antialiased selection:bg-brand-primary selection:text-white">
+
+    <!-- ================= BARRA DE NAVEGACIÓN (UNA SOLA LÍNEA) ================= -->
+    <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-brand-secondary">
+        <div class="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+            <div class="flex flex-nowrap justify-between items-center h-20 gap-3 lg:gap-6">
+                <!-- Logotipo Nuevo: Cabeza de Oso con orejas a rejilla, ojo botón y ojo X -->
+                <a href="#" class="flex items-center gap-2.5 lg:gap-3 shrink-0 whitespace-nowrap group">
+                    <div class="w-11 h-11 lg:w-12 lg:h-12 rounded-2xl bg-white border border-brand-secondary/90 flex items-center justify-center shrink-0 shadow-xs p-1 group-hover:scale-105 transition-transform">
+                        <!-- Imagen opcional logo.png con respaldo automático al SVG nítido del oso -->
+                        <img
+                            src="logo.png"
+                            alt="Logotipo Trapo & Ternura"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                            class="w-full h-full object-contain"
+                        >
+                        <svg style="display:none;" class="w-full h-full" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Oso Trapo & Ternura">
+                            <defs>
+                                <clipPath id="left-ear-clip">
+                                    <circle cx="46" cy="54" r="32"/>
+                                </clipPath>
+                                <clipPath id="right-ear-clip">
+                                    <circle cx="154" cy="54" r="32"/>
+                                </clipPath>
+                            </defs>
+                            <!-- Oreja izquierda con rejilla blanca -->
+                            <g clip-path="url(#left-ear-clip)">
+                                <circle cx="46" cy="54" r="32" fill="#163f7e"/>
+                                <g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
+                                    <line x1="10" y1="40" x2="72" y2="14"/>
+                                    <line x1="14" y1="56" x2="80" y2="28"/>
+                                    <line x1="18" y1="72" x2="84" y2="44"/>
+                                    <line x1="26" y1="86" x2="86" y2="60"/>
+                                    <line x1="34" y1="16" x2="14" y2="78"/>
+                                    <line x1="50" y1="20" x2="28" y2="84"/>
+                                    <line x1="66" y1="24" x2="44" y2="88"/>
+                                    <line x1="80" y1="30" x2="60" y2="90"/>
+                                </g>
+                            </g>
+                            <!-- Oreja derecha con rejilla blanca -->
+                            <g clip-path="url(#right-ear-clip)">
+                                <circle cx="154" cy="54" r="32" fill="#163f7e"/>
+                                <g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
+                                    <line x1="128" y1="14" x2="190" y2="40"/>
+                                    <line x1="120" y1="28" x2="186" y2="56"/>
+                                    <line x1="116" y1="44" x2="182" y2="72"/>
+                                    <line x1="114" y1="60" x2="174" y2="86"/>
+                                    <line x1="166" y1="16" x2="186" y2="78"/>
+                                    <line x1="150" y1="20" x2="172" y2="84"/>
+                                    <line x1="134" y1="24" x2="156" y2="88"/>
+                                    <line x1="120" y1="30" x2="140" y2="90"/>
+                                </g>
+                            </g>
+                            <!-- Cabeza principal -->
+                            <circle cx="100" cy="112" r="74" fill="#163f7e"/>
+                            <!-- Ojo izquierdo de botón con 4 agujeros -->
+                            <circle cx="65" cy="92" r="19" fill="#ffffff"/>
+                            <circle cx="59.5" cy="86.5" r="2.7" fill="#163f7e"/>
+                            <circle cx="70.5" cy="86.5" r="2.7" fill="#163f7e"/>
+                            <circle cx="59.5" cy="97.5" r="2.7" fill="#163f7e"/>
+                            <circle cx="70.5" cy="97.5" r="2.7" fill="#163f7e"/>
+                            <!-- Ojo derecho en forma de X -->
+                            <path d="M124 81L146 103M146 81L124 103" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+                            <!-- Hocico blanco -->
+                            <ellipse cx="100" cy="142" rx="34" ry="27" fill="#ffffff"/>
+                            <!-- Nariz y boca sonriente -->
+                            <ellipse cx="100" cy="133" rx="9" ry="6" fill="#163f7e"/>
+                            <path d="M100 138V151" stroke="#163f7e" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M84 146C89 154 111 154 116 146" stroke="#163f7e" stroke-width="4.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="whitespace-nowrap">
+                        <span class="font-serif text-lg lg:text-xl font-bold text-brand-primary tracking-tight block leading-none">Trapo & Ternura</span>
+                        <span class="text-[10px] lg:text-[11px] uppercase tracking-widest text-brand-primary/70 font-medium block mt-0.5">Talleres & Recogida</span>
+                    </div>
+                </a>
+
+                <!-- Navegación Desktop y Tablet en una sola línea -->
+                <nav class="hidden md:flex flex-nowrap items-center justify-center flex-1 gap-4 lg:gap-8 xl:gap-12 text-xs lg:text-sm font-medium text-brand-ink/80">
+                    <a href="#como-funciona" class="whitespace-nowrap hover:text-brand-primary transition-colors">Cómo funciona</a>
+                    <a href="#fotos" class="whitespace-nowrap hover:text-brand-primary transition-colors">Fotos</a>
+                    <a href="#sobre-nosotros" class="whitespace-nowrap hover:text-brand-primary transition-colors">Sobre nosotros</a>
+                    <a href="#faq" class="whitespace-nowrap hover:text-brand-primary transition-colors">Preguntas</a>
+                </nav>
+
+                <!-- Botones Acción Cabecera ('Ver talleres' ANTES que 'Pedir recogida') -->
+                <div class="hidden sm:flex flex-nowrap items-center gap-2 lg:gap-3 shrink-0">
+                    <a href="#talleres" class="whitespace-nowrap px-4 lg:px-5 py-2.5 rounded-xl text-xs lg:text-sm font-semibold text-white bg-brand-primary hover:bg-brand-primaryDark shadow-sm transition-all">
+                        Ver talleres
+                    </a>
+                    <a href="#recogida" class="whitespace-nowrap px-3.5 lg:px-5 py-2.5 rounded-xl text-xs lg:text-sm font-semibold text-brand-primary bg-brand-secondary/75 hover:bg-brand-secondary transition-colors">
+                        Pedir recogida
+                    </a>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden shrink-0 p-2.5 rounded-xl text-brand-primary hover:bg-brand-secondary/60 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-brand-secondary px-4 pt-2 pb-6 space-y-3">
+            <a href="#como-funciona" class="block py-2.5 px-3 rounded-xl text-base font-medium text-brand-ink hover:bg-brand-secondary/50">Cómo funciona</a>
+            <a href="#fotos" class="block py-2.5 px-3 rounded-xl text-base font-medium text-brand-ink hover:bg-brand-secondary/50">Fotos</a>
+            <a href="#sobre-nosotros" class="block py-2.5 px-3 rounded-xl text-base font-medium text-brand-ink hover:bg-brand-secondary/50">Sobre nosotros</a>
+            <a href="#faq" class="block py-2.5 px-3 rounded-xl text-base font-medium text-brand-ink hover:bg-brand-secondary/50">Preguntas</a>
+            <div class="pt-2 grid grid-cols-2 gap-3">
+                <a href="#talleres" class="text-center py-3 rounded-xl text-sm font-semibold text-white bg-brand-primary">Ver talleres</a>
+                <a href="#recogida" class="text-center py-3 rounded-xl text-sm font-semibold text-brand-primary bg-brand-secondary">Pedir recogida</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= SECCIÓN HERO ================= -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-secondary/55 via-brand-secondary/25 to-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Columna Texto -->
+                <div class="lg:col-span-7 space-y-6">
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-bold text-brand-primary leading-[1.12] tracking-tight">
+                        Convierte tus prendas con historia en un peluche único
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-brand-ink/80 leading-relaxed max-w-2xl">
+                        Pasamos a recoger ropa por tu casa en València o puedes traer esa prenda especial directamente al taller. Te enseñamos paso a paso a diseñarla, cortarla y coserla mientras pasamos una tarde tranquila entre hilos y café.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#talleres" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand-primary text-white font-semibold text-base hover:bg-brand-primaryDark shadow-md hover:shadow-lg transition-all">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                            Ver próximos talleres
+                        </a>
+                        <a href="#recogida" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white text-brand-primary border-2 border-brand-primary font-semibold text-base hover:bg-brand-secondary/50 transition-all">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                            </svg>
+                            Solicitar recogida en casa
+                        </a>
+                    </div>
+
+                    <!-- Datos honestos de un proyecto que arranca -->
+                    <div class="pt-4 flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-brand-ink/80">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-brand-primary"></span>
+                            <span>Primeras fechas abiertas</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-brand-primary"></span>
+                            <span>Grupos reducidos de 6 plazas</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-brand-primary"></span>
+                            <span>No hace falta saber coser</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Visual (Ilustración de transformación + nota de taller) -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-brand-secondary">
+                        <div class="stitch-card rounded-2xl bg-brand-secondary/35 p-6 flex flex-col items-center text-center">
+                            <!-- Ilustración SVG de transformación Camisa -> Peluche -->
+                            <svg class="w-full max-w-[280px] h-auto" viewBox="0 0 320 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="82" cy="105" r="56" fill="#ffffff"/>
+                                <circle cx="238" cy="105" r="56" fill="#ffffff"/>
+                                <path d="M144 105H176" stroke="#163f7e" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+                                <path d="M170 99L177 105L170 111" stroke="#163f7e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                <!-- Izquierda: Prenda especial -->
+                                <path d="M62 72L44 84L52 98L62 92V138H102V92L112 98L120 84L102 72L92 78C86 82 78 82 72 78L62 72Z" fill="#d9dfe6" stroke="#163f7e" stroke-width="2.2" stroke-linejoin="round"/>
+                                <path d="M82 81V138" stroke="#163f7e" stroke-width="1.5" stroke-dasharray="3 3"/>
+                                <circle cx="74" cy="98" r="4" fill="#163f7e" fill-opacity="0.25"/>
+                                <text x="82" y="178" text-anchor="middle" fill="#163f7e" font-size="12" font-weight="600" font-family="Inter, sans-serif">Tu prenda especial</text>
+
+                                <!-- Derecha: Peluche único -->
+                                <circle cx="216" cy="74" r="11" fill="#d9dfe6" stroke="#163f7e" stroke-width="2.2"/>
+                                <circle cx="260" cy="74" r="11" fill="#d9dfe6" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="238" cy="106" rx="28" ry="26" fill="#ffffff" stroke="#163f7e" stroke-width="2.2"/>
+                                <rect x="242" y="88" width="12" height="12" rx="3" transform="rotate(12 242 88)" fill="#d9dfe6" stroke="#163f7e" stroke-width="1.3" stroke-dasharray="2 2"/>
+                                <circle cx="228" cy="103" r="2.5" fill="#163f7e"/>
+                                <path d="M245 100L251 106M251 100L245 106" stroke="#163f7e" stroke-width="2" stroke-linecap="round"/>
+                                <ellipse cx="238" cy="113" rx="8" ry="6" fill="#d9dfe6"/>
+                                <circle cx="238" cy="111" r="2.2" fill="#163f7e"/>
+                                <path d="M234 116C236 118 240 118 242 116" stroke="#163f7e" stroke-width="1.8" stroke-linecap="round"/>
+                                <path d="M238 139C238 139 231 134.5 231 130.5C231 128.5 232.6 127 234.5 127C235.8 127 237 127.8 238 129C239 127.8 240.2 127 241.5 127C243.4 127 245 128.5 245 130.5C245 134.5 238 139 238 139Z" fill="#163f7e"/>
+                                <text x="238" y="178" text-anchor="middle" fill="#163f7e" font-size="12" font-weight="600" font-family="Inter, sans-serif">Tu peluche único</text>
+                            </svg>
+
+                            <div class="mt-4 pt-4 border-t border-brand-primary/15 w-full flex items-center justify-between text-left">
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-brand-primary/70 font-semibold">Primera edición · València</p>
+                                    <p class="text-sm font-bold text-brand-primary">Osito Recuerdo · Merienda incluida</p>
+                                </div>
+                                <a href="#talleres" class="px-3.5 py-2 rounded-xl bg-brand-primary text-white text-xs font-semibold hover:bg-brand-primaryDark transition-colors">
+                                    Ver fechas →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECCIÓN CÓMO FUNCIONA (3 PASOS) ================= -->
+    <section id="como-funciona" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-primary bg-brand-secondary px-3.5 py-1.5 rounded-full">Sin complicaciones</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-primary mt-4">Cómo funciona Trapo & Ternura</h2>
+                <p class="text-brand-ink/75 mt-3 text-base sm:text-lg">
+                    Combinamos recogida de ropa en casa con talleres en grupos de máximo 6 personas para que puedas crear con tus propias manos.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Paso 1 -->
+                <div class="relative rounded-3xl bg-brand-secondary/35 p-8 border border-brand-secondary hover:border-brand-primary/30 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-primary text-white font-serif font-bold text-xl flex items-center justify-center mb-6 shadow-sm">
+                        1
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-brand-primary mb-3">Elige o entrega tu prenda</h3>
+                    <p class="text-brand-ink/80 text-sm leading-relaxed mb-5">
+                        Pide que pasemos por tu portal a recoger ropa (gratis al reservar taller o donar prendas que ya no uses), tráela el día de la sesión o elige telas de nuestro archivo recuperado.
+                    </p>
+                    <a href="#recogida" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-primary hover:underline">
+                        Pedir recogida a domicilio
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="relative rounded-3xl bg-brand-secondary/35 p-8 border border-brand-secondary hover:border-brand-primary/30 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-primary text-white font-serif font-bold text-xl flex items-center justify-center mb-6 shadow-sm">
+                        2
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-brand-primary mb-3">Ven al taller y aprende a coser</h3>
+                    <p class="text-brand-ink/80 text-sm leading-relaxed mb-5">
+                        No hace falta haber tocado una aguja antes. Practicamos primero en retales de prueba, marcamos el patrón contigo y te ayudamos en cada costura mientras tomamos un café o infusión.
+                    </p>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-primary bg-white px-3 py-1 rounded-lg border border-brand-secondary">
+                        Máquinas, hilos y café incluidos
+                    </span>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="relative rounded-3xl bg-brand-secondary/35 p-8 border border-brand-secondary hover:border-brand-primary/30 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-primary text-white font-serif font-bold text-xl flex items-center justify-center mb-6 shadow-sm">
+                        3
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-brand-primary mb-3">Llévate tu peluche hecho por ti</h3>
+                    <p class="text-brand-ink/80 text-sm leading-relaxed mb-5">
+                        Te vas a casa con un peluche irrepetible listo para abrazar o regalar, habiendo evitado que esa tela acabe en la basura y manteniendo vivo su recuerdo.
+                    </p>
+                    <a href="#talleres" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-primary hover:underline">
+                        Explorar próximos modelos
+                        <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECCIÓN FOTOS (TABLÓN DEL TALLER) ================= -->
+    <section id="fotos" class="py-20 bg-brand-secondary/40 border-y border-brand-secondary">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-primary bg-white px-3.5 py-1.5 rounded-full border border-brand-primary/15">Tablón del taller</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-primary mt-4">Peluches reales hechos con ropa con historia</h2>
+                    <p class="text-brand-ink/80 mt-3 text-base">
+                        Cada peluche salió de una prenda que alguien tenía guardada en el armario o que recogimos en casa. Haz clic en cualquiera para ver qué prenda era antes y cómo resolvimos cada costura.
+                    </p>
+                </div>
+                <div class="text-xs text-brand-primary/85 bg-white px-4 py-3 rounded-2xl stitch-card max-w-xs">
+                    <strong>Apunte de taller:</strong> Conservamos botones, bolsillos o puños originales siempre que se puede para que reconozcas tu prenda al instante.
+                </div>
+            </div>
+
+            <!-- Grid estilo Polaroid / Apuntes de Taller -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7" id="gallery-grid">
+                <!-- Foto 1: Oso Bruno -->
+                <article onclick="openPhotoModal('bruno')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:-rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 1 · Franela</span>
+                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="plaid-bruno" width="16" height="16" patternUnits="userSpaceOnUse">
+                                        <rect width="16" height="16" fill="#d9dfe6"/>
+                                        <path d="M0 8H16M8 0V16" stroke="#163f7e" stroke-width="2" stroke-opacity="0.28"/>
+                                        <path d="M0 14H16M14 0V16" stroke="#163f7e" stroke-width="1" stroke-opacity="0.15"/>
+                                    </pattern>
+                                </defs>
+                                <ellipse cx="110" cy="194" rx="54" ry="9" fill="#163f7e" fill-opacity="0.1"/>
+                                <circle cx="74" cy="54" r="18" fill="url(#plaid-bruno)" stroke="#163f7e" stroke-width="2.2"/>
+                                <circle cx="74" cy="54" r="9" fill="#ffffff" stroke="#163f7e" stroke-width="1.3" stroke-dasharray="2 2"/>
+                                <circle cx="146" cy="54" r="18" fill="url(#plaid-bruno)" stroke="#163f7e" stroke-width="2.2"/>
+                                <circle cx="146" cy="54" r="9" fill="#ffffff" stroke="#163f7e" stroke-width="1.3" stroke-dasharray="2 2"/>
+                                <ellipse cx="62" cy="134" rx="15" ry="24" transform="rotate(24 62 134)" fill="url(#plaid-bruno)" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="158" cy="134" rx="15" ry="24" transform="rotate(-24 158 134)" fill="url(#plaid-bruno)" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="84" cy="176" rx="17" ry="14" fill="#ffffff" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="136" cy="176" rx="17" ry="14" fill="#ffffff" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="110" cy="142" rx="40" ry="42" fill="url(#plaid-bruno)" stroke="#163f7e" stroke-width="2.4"/>
+                                <path d="M110 100V184" stroke="#163f7e" stroke-width="1.4" stroke-dasharray="3 3"/>
+                                <path d="M118 128H136V144L127 150L118 144V128Z" fill="#ffffff" stroke="#163f7e" stroke-width="1.6"/>
+                                <circle cx="127" cy="134" r="2" fill="#163f7e"/>
+                                <ellipse cx="110" cy="84" rx="42" ry="36" fill="url(#plaid-bruno)" stroke="#163f7e" stroke-width="2.4"/>
+                                <circle cx="94" cy="79" r="4.5" fill="#163f7e"/>
+                                <circle cx="92.5" cy="77.5" r="1.2" fill="#ffffff"/>
+                                <circle cx="126" cy="79" r="4.5" fill="#163f7e"/>
+                                <circle cx="124.5" cy="77.5" r="1.2" fill="#ffffff"/>
+                                <ellipse cx="110" cy="94" rx="14" ry="10" fill="#ffffff" stroke="#163f7e" stroke-width="1.6"/>
+                                <ellipse cx="110" cy="91" rx="4.5" ry="3" fill="#163f7e"/>
+                                <path d="M104 98C107 101 113 101 116 98" stroke="#163f7e" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="mt-4 px-1">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-serif text-lg font-bold text-brand-primary">Oso «Bruno»</h3>
+                                <span class="text-[11px] font-medium text-brand-ink/60">Cosido por Marta</span>
+                            </div>
+                            <p class="text-xs text-brand-ink/80 mt-2 leading-relaxed">
+                                Hecho con una camisa de cuadros de franela de su abuelo. Le dejamos el bolsillo del pecho intacto en la barriga.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
+                        <span>Ver antes y después</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </article>
+
+                <!-- Foto 2: Conejo Lula -->
+                <article onclick="openPhotoModal('lula')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 2 · Pijama bebé</span>
+                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="stripes-lula" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
+                                        <rect width="10" height="10" fill="#ffffff"/>
+                                        <rect width="10" height="4" fill="#d9dfe6"/>
+                                    </pattern>
+                                </defs>
+                                <ellipse cx="110" cy="194" rx="50" ry="8" fill="#163f7e" fill-opacity="0.1"/>
+                                <path d="M92 78C80 42 82 22 93 22C103 22 106 44 103 78" fill="url(#stripes-lula)" stroke="#163f7e" stroke-width="2.2" stroke-linecap="round"/>
+                                <path d="M93 70C87 46 88 32 93 32C98 32 99 46 98 70" fill="#d9dfe6" stroke="#163f7e" stroke-width="1.2" stroke-dasharray="2 2"/>
+                                <path d="M128 78C140 42 138 22 127 22C117 22 114 44 117 78" fill="url(#stripes-lula)" stroke="#163f7e" stroke-width="2.2" stroke-linecap="round"/>
+                                <path d="M127 70C133 46 132 32 127 32C122 32 121 46 122 70" fill="#d9dfe6" stroke="#163f7e" stroke-width="1.2" stroke-dasharray="2 2"/>
+                                <ellipse cx="70" cy="140" rx="12" ry="22" transform="rotate(20 70 140)" fill="url(#stripes-lula)" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="150" cy="140" rx="12" ry="22" transform="rotate(-20 150 140)" fill="url(#stripes-lula)" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="88" cy="180" rx="16" ry="11" fill="#d9dfe6" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="132" cy="180" rx="16" ry="11" fill="#d9dfe6" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="110" cy="146" rx="34" ry="38" fill="url(#stripes-lula)" stroke="#163f7e" stroke-width="2.4"/>
+                                <path d="M110 156C110 156 99 148.5 99 141.5C99 138 101.8 135.5 105 135.5C107.2 135.5 109.2 136.8 110 138.8C110.8 136.8 112.8 135.5 115 135.5C118.2 135.5 121 138 121 141.5C121 148.5 110 156 110 156Z" fill="#163f7e" fill-opacity="0.18" stroke="#163f7e" stroke-width="1.5" stroke-dasharray="2 2"/>
+                                <ellipse cx="110" cy="94" rx="36" ry="32" fill="url(#stripes-lula)" stroke="#163f7e" stroke-width="2.4"/>
+                                <circle cx="96" cy="90" r="3.8" fill="#163f7e"/>
+                                <circle cx="124" cy="90" r="3.8" fill="#163f7e"/>
+                                <path d="M107 99L113 99L110 103Z" fill="#163f7e"/>
+                                <path d="M110 103V107M105 108C107 110 109 109 110 107C111 109 113 110 115 108" stroke="#163f7e" stroke-width="1.6" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="mt-4 px-1">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-serif text-lg font-bold text-brand-primary">Conejo «Lula»</h3>
+                                <span class="text-[11px] font-medium text-brand-ink/60">Tela finita</span>
+                            </div>
+                            <p class="text-xs text-brand-ink/80 mt-2 leading-relaxed">
+                                Primer pijama de rayas de algodón de Leo. Tela complicada porque cedía mucho, pero la reforzamos por dentro y quedó genial.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
+                        <span>Ver antes y después</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </article>
+
+                <!-- Foto 3: Ballena Nube -->
+                <article onclick="openPhotoModal('nube')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:-rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 3 · Vaquero</span>
+                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="denim-nube" width="8" height="8" patternUnits="userSpaceOnUse">
+                                        <rect width="8" height="8" fill="#163f7e" fill-opacity="0.88"/>
+                                        <path d="M0 8L8 0" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.22"/>
+                                    </pattern>
+                                    <pattern id="belly-nube" width="12" height="12" patternUnits="userSpaceOnUse">
+                                        <rect width="12" height="12" fill="#ffffff"/>
+                                        <rect width="12" height="5" fill="#d9dfe6"/>
+                                    </pattern>
+                                </defs>
+                                <ellipse cx="112" cy="186" rx="64" ry="8" fill="#163f7e" fill-opacity="0.1"/>
+                                <path d="M98 66C94 52 84 48 80 54M104 66C106 50 116 46 120 52" stroke="#163f7e" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+                                <path d="M36 122C36 86 68 68 106 68C142 68 164 88 172 114L194 94C198 104 194 118 184 124C194 130 198 142 192 150L170 134C158 156 132 166 96 166C58 166 36 148 36 122Z" fill="url(#denim-nube)" stroke="#163f7e" stroke-width="2.4" stroke-linejoin="round"/>
+                                <path d="M38 128C54 136 112 138 166 126C156 152 130 165 96 165C60 165 40 150 38 128Z" fill="url(#belly-nube)" stroke="#163f7e" stroke-width="1.8"/>
+                                <path d="M46 124C74 131 124 131 160 121" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4 3"/>
+                                <path d="M114 132C122 146 134 150 140 144C144 138 134 128 122 126" fill="#2356a4" stroke="#163f7e" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="66" cy="112" r="4.5" fill="#ffffff" stroke="#163f7e" stroke-width="1.5"/>
+                                <circle cx="66" cy="112" r="2" fill="#163f7e"/>
+                                <path d="M48 122C54 127 62 127 68 123" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="mt-4 px-1">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-serif text-lg font-bold text-brand-primary">Ballena «Nube»</h3>
+                                <span class="text-[11px] font-medium text-brand-ink/60">Banco textil</span>
+                            </div>
+                            <p class="text-xs text-brand-ink/80 mt-2 leading-relaxed">
+                                Aprovechamos las perneras de unos vaqueros rotos recogidos en Benimaclet y una camiseta marinera de nuestro archivo.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
+                        <span>Ver antes y después</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </article>
+
+                <!-- Foto 4: Perro Toby -->
+                <article onclick="openPhotoModal('toby')" class="group cursor-pointer bg-white rounded-3xl p-4 pb-6 border border-brand-secondary shadow-xs hover:shadow-lg hover:-translate-y-1 sm:rotate-1 hover:rotate-0 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="relative rounded-2xl bg-brand-secondary/50 aspect-square overflow-hidden flex items-center justify-center p-4 border border-brand-primary/10">
+                            <span class="absolute top-3 left-3 text-[11px] font-semibold bg-white/95 text-brand-primary px-2.5 py-1 rounded-lg shadow-2xs">Patrón nº 4 · Lana</span>
+                            <svg class="w-full h-full group-hover:scale-105 transition-transform duration-300" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="knit-toby" width="14" height="14" patternUnits="userSpaceOnUse">
+                                        <rect width="14" height="14" fill="#d9dfe6"/>
+                                        <path d="M3 3L7 7L11 3M3 10L7 14L11 10" stroke="#163f7e" stroke-width="1.4" stroke-opacity="0.35" stroke-linecap="round"/>
+                                    </pattern>
+                                </defs>
+                                <ellipse cx="110" cy="194" rx="52" ry="8" fill="#163f7e" fill-opacity="0.1"/>
+                                <path d="M148 156C166 148 174 134 168 126C162 120 152 134 144 146" fill="url(#knit-toby)" stroke="#163f7e" stroke-width="2.2" stroke-linecap="round"/>
+                                <ellipse cx="110" cy="146" rx="38" ry="38" fill="url(#knit-toby)" stroke="#163f7e" stroke-width="2.4"/>
+                                <rect x="82" y="114" width="56" height="12" rx="6" fill="#163f7e"/>
+                                <path d="M88 116V124M96 116V124M104 116V124M112 116V124M120 116V124M128 116V124" stroke="#ffffff" stroke-width="1.3" stroke-opacity="0.7"/>
+                                <ellipse cx="86" cy="178" rx="15" ry="12" fill="#ffffff" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="134" cy="178" rx="15" ry="12" fill="#ffffff" stroke="#163f7e" stroke-width="2.2"/>
+                                <ellipse cx="110" cy="84" rx="38" ry="34" fill="url(#knit-toby)" stroke="#163f7e" stroke-width="2.4"/>
+                                <path d="M74 72C60 78 56 102 64 114C70 122 78 110 78 92" fill="#163f7e" stroke="#163f7e" stroke-width="2.2" stroke-linejoin="round"/>
+                                <path d="M146 72C160 78 164 102 156 114C150 122 142 110 142 92" fill="#163f7e" stroke="#163f7e" stroke-width="2.2" stroke-linejoin="round"/>
+                                <circle cx="125" cy="80" r="13" fill="#ffffff" stroke="#163f7e" stroke-width="1.3" stroke-dasharray="2 2"/>
+                                <circle cx="95" cy="80" r="4" fill="#163f7e"/>
+                                <circle cx="125" cy="80" r="4" fill="#163f7e"/>
+                                <ellipse cx="110" cy="96" rx="15" ry="11" fill="#ffffff" stroke="#163f7e" stroke-width="1.8"/>
+                                <ellipse cx="110" cy="92" rx="5.5" ry="3.8" fill="#163f7e"/>
+                                <path d="M110 96V101M103 102C106 105 114 105 117 102" stroke="#163f7e" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="mt-4 px-1">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-serif text-lg font-bold text-brand-primary">Perro «Toby»</h3>
+                                <span class="text-[11px] font-medium text-brand-ink/60">Cosido por Carlos</span>
+                            </div>
+                            <p class="text-xs text-brand-ink/80 mt-2 leading-relaxed">
+                                Jersey de lana azul marino que encogió en la lavadora. Usamos el elástico del cuello para hacerle el collar.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-brand-secondary/70 px-1 flex items-center justify-between text-xs font-semibold text-brand-primary">
+                        <span>Ver antes y después</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECCIÓN SOBRE NOSOTROS ================= -->
+    <section id="sobre-nosotros" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-primary bg-brand-secondary px-3.5 py-1.5 rounded-full">Sobre nosotros</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-primary leading-tight mt-4 mb-8">
+                De las pantallas en clase a coser prendas con historia
+            </h2>
+            <div class="space-y-6 text-brand-ink/85 text-base sm:text-lg leading-relaxed text-left bg-brand-secondary/30 p-7 sm:p-10 rounded-3xl border border-brand-secondary">
+                <p>
+                    Somos 4 estudiantes de Ingeniería Informática. Durante toda la carrera estuvimos delante de un ordenador, trabajando mayoritariamente de forma individual menos algunos trabajos en grupo, pero en cuarto recibimos una charla sobre las buenas prácticas para una moda sostenible.
+                </p>
+                <p>
+                    Ahí nos dimos cuenta de la importancia de reciclar ya que hay una gran cantidad de productos que se desperdician, y en especial esas prendas que todos guardamos en el fondo del armario que ya no nos podemos poner pero tienen un gran valor sentimental.
+                </p>
+                <p>
+                    Impulsados por la asignatura de Modelo de Negocios, decidimos crear Trapo & Ternura. Queríamos que cualquier persona pudiera darnos su ropa en casa o venir a pasar una tarde tranquila aprendiendo a convertir una prenda querida en un peluche para toda la vida.
+                </p>
+            </div>
+
+            <div class="pt-8 flex flex-wrap justify-center gap-3">
+                <a href="#talleres" class="px-6 py-3.5 rounded-xl bg-brand-primary text-white text-sm font-semibold hover:bg-brand-primaryDark transition-colors">
+                    Ven a conocernos al taller
+                </a>
+                <a href="#recogida" class="px-6 py-3.5 rounded-xl bg-brand-secondary/70 text-brand-primary text-sm font-semibold hover:bg-brand-secondary transition-colors">
+                    Dona ropa de tu armario
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECCIÓN PRÓXIMOS TALLERES ================= -->
+    <section id="talleres" class="py-20 bg-brand-secondary/50 border-y border-brand-secondary">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-primary bg-white px-3.5 py-1.5 rounded-full border border-brand-primary/15">Calendario abierto · València</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-primary mt-4">Próximos Talleres Presenciales</h2>
+                    <p class="text-brand-ink/80 mt-2 max-w-xl">
+                        Grupos de máximo 6 personas para poder estar pendientes de cada puntada. Puedes traer tu prenda favorita o escoger entre nuestra selección de ropa recuperada.
+                    </p>
+                </div>
+
+                <!-- Filtros interactivos -->
+                <div id="workshop-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filtrar talleres por nivel">
+                    <button data-filter="Todos" class="filter-btn active px-4 py-2.5 rounded-xl text-sm font-semibold bg-brand-primary text-white shadow-xs transition-all">
+                        Todos
+                    </button>
+                    <button data-filter="Iniciación" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-brand-primary hover:bg-brand-secondary transition-all">
+                        Iniciación
+                    </button>
+                    <button data-filter="Nivel Medio" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-brand-primary hover:bg-brand-secondary transition-all">
+                        Nivel Medio
+                    </button>
+                    <button data-filter="En Familia" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-brand-primary hover:bg-brand-secondary transition-all">
+                        En Familia
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid dinámico de talleres -->
+            <div id="workshops-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Se renderiza dinámicamente mediante JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECCIÓN RECOGIDA A DOMICILIO ================= -->
+    <section id="recogida" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <!-- Información lateral -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-primary bg-brand-secondary px-3.5 py-1.5 rounded-full">Servicio por barrios</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-primary leading-tight">
+                        Solicita la recogida de ropa en tu casa
+                    </h2>
+                    <p class="text-brand-ink/80 leading-relaxed">
+                        ¿Tienes prendas que ya no usas o esa camisa especial que quieres convertir en peluche pero no puedes acercarla antes del taller? Pasamos nosotros mismos a recogerla por tu portal.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-brand-secondary/40 border border-brand-secondary">
+                            <div class="w-9 h-9 rounded-xl bg-brand-primary text-white flex items-center justify-center shrink-0 mt-0.5 font-serif font-bold">
+                                1
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-brand-primary text-sm">Prenda especial para tu taller</h3>
+                                <p class="text-xs text-brand-ink/75 mt-1 leading-relaxed">
+                                    La recogemos, revisamos el tejido y preparamos el patrón con antelación para que el día del taller esté lista para coser sin riesgos.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-brand-secondary/40 border border-brand-secondary">
+                            <div class="w-9 h-9 rounded-xl bg-brand-primary text-white flex items-center justify-center shrink-0 mt-0.5 font-serif font-bold">
+                                2
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-brand-primary text-sm">Donación al Banco Textil</h3>
+                                <p class="text-xs text-brand-ink/75 mt-1 leading-relaxed">
+                                    Recogemos ropa en buen estado (algodón, pana, lana, vaquero, franela) para nutrir los talleres de quienes no traen prenda propia.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Historial de solicitudes realizadas en esta sesión -->
+                    <div id="pickup-history-box" class="hidden pt-4">
+                        <div class="rounded-2xl border border-brand-primary/25 bg-brand-secondary/30 p-5">
+                            <div class="flex items-center justify-between mb-3">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-brand-primary">Tus recogidas solicitadas</h4>
+                                <span id="pickup-count-badge" class="text-xs font-bold bg-brand-primary text-white px-2.5 py-0.5 rounded-full">0</span>
+                            </div>
+                            <div id="pickup-history-list" class="space-y-2.5"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario interactivo de recogida -->
+                <div class="lg:col-span-7">
+                    <div class="rounded-3xl bg-brand-secondary/35 border border-brand-secondary p-6 sm:p-9 shadow-sm">
+                        <form id="pickup-form" class="space-y-5" novalidate>
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="pickup-name" class="block text-sm font-semibold text-brand-primary mb-1.5">Nombre completo *</label>
+                                    <input type="text" id="pickup-name" required placeholder="Ej. Laura Martínez"
+                                        class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                                </div>
+                                <div>
+                                    <label for="pickup-phone" class="block text-sm font-semibold text-brand-primary mb-1.5">Teléfono / WhatsApp *</label>
+                                    <input type="tel" id="pickup-phone" required placeholder="Ej. 612 345 678"
+                                        class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-3 gap-5">
+                                <div class="sm:col-span-2">
+                                    <label for="pickup-address" class="block text-sm font-semibold text-brand-primary mb-1.5">Dirección de recogida *</label>
+                                    <input type="text" id="pickup-address" required placeholder="Calle, número, piso y puerta"
+                                        class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                                </div>
+                                <div>
+                                    <label for="pickup-zip" class="block text-sm font-semibold text-brand-primary mb-1.5">Código Postal *</label>
+                                    <input type="text" id="pickup-zip" required maxlength="5" placeholder="Ej. 46020"
+                                        class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="pickup-date" class="block text-sm font-semibold text-brand-primary mb-1.5">Fecha preferida *</label>
+                                    <input type="date" id="pickup-date" required
+                                        class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                                </div>
+                                <div>
+                                    <label for="pickup-slot" class="block text-sm font-semibold text-brand-primary mb-1.5">Franja horaria *</label>
+                                    <select id="pickup-slot" required
+                                        class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                                        <option value="Mañana (10:00 - 13:30)">Mañana (10:00 - 13:30)</option>
+                                        <option value="Tarde (16:30 - 20:00)">Tarde (16:30 - 20:00)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Tipo de recogida -->
+                            <div>
+                                <span class="block text-sm font-semibold text-brand-primary mb-2">Motivo de la recogida *</span>
+                                <div class="grid sm:grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="pickup-type" value="Prenda especial para mi taller" class="peer sr-only" checked>
+                                        <div class="p-3.5 rounded-xl bg-white border-2 border-brand-primary/15 peer-checked:border-brand-primary peer-checked:bg-brand-primary/5 transition-all">
+                                            <p class="text-sm font-semibold text-brand-primary">Prenda especial para taller</p>
+                                            <p class="text-xs text-brand-ink/70 mt-0.5">Para prepararla antes de tu sesión</p>
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="pickup-type" value="Donación para el banco textil" class="peer sr-only">
+                                        <div class="p-3.5 rounded-xl bg-white border-2 border-brand-primary/15 peer-checked:border-brand-primary peer-checked:bg-brand-primary/5 transition-all">
+                                            <p class="text-sm font-semibold text-brand-primary">Donación al banco textil</p>
+                                            <p class="text-xs text-brand-ink/70 mt-0.5">Ropa reutilizable para los talleres</p>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Cantidad aproximada -->
+                            <div>
+                                <label for="pickup-quantity" class="block text-sm font-semibold text-brand-primary mb-1.5">Cantidad aproximada</label>
+                                <select id="pickup-quantity"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                                    <option value="1-2 prendas especiales">1 - 2 prendas especiales</option>
+                                    <option value="1 bolsa mediana">1 bolsa mediana (4 - 8 prendas)</option>
+                                    <option value="Varias bolsas / caja">Varias bolsas o caja de ropa</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="pickup-notes" class="block text-sm font-semibold text-brand-primary mb-1.5">Notas sobre la prenda o acceso (opcional)</label>
+                                <textarea id="pickup-notes" rows="2" placeholder="Ej. Es una camisa de franela de mi abuelo, me gustaría hacer un osito con el bolsillo intacto..."
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-brand-primary/20 text-brand-ink text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary"></textarea>
+                            </div>
+
+                            <!-- Mensaje de error de validación -->
+                            <div id="pickup-error" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-800 text-xs font-medium"></div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-brand-primary text-white font-semibold text-base hover:bg-brand-primaryDark shadow-md transition-all flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                Pedir que pasemos a recogerla
+                            </button>
+                        </form>
+
+                        <!-- Tarjeta de confirmación directa por WhatsApp tras enviar -->
+                        <div id="pickup-confirmation" class="hidden animate-fade-in space-y-5">
+                            <div class="flex items-center gap-3 text-brand-primary">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-primary text-white flex items-center justify-center shrink-0">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-brand-primary/70">¡Apuntado!</span>
+                                    <h3 class="font-serif text-2xl font-bold text-brand-primary">Te escribimos hoy por WhatsApp</h3>
+                                </div>
+                            </div>
+
+                            <div class="p-5 rounded-2xl bg-white border border-brand-primary/20 space-y-2.5 text-sm">
+                                <p><strong class="text-brand-primary">Quién nos abre:</strong> <span id="conf-name"></span> (<span id="conf-phone"></span>)</p>
+                                <p><strong class="text-brand-primary">Dirección:</strong> <span id="conf-address"></span></p>
+                                <p><strong class="text-brand-primary">Cuándo te viene bien:</strong> <span id="conf-datetime"></span></p>
+                                <p><strong class="text-brand-primary">Qué recogemos:</strong> <span id="conf-type"></span> · <span id="conf-qty"></span></p>
+                            </div>
+
+                            <p class="text-xs text-brand-ink/75 leading-relaxed">
+                                Uno de los cuatro te escribirá por WhatsApp para cuadrar la hora exacta a la que pasamos por tu portal. Si quieres adelantarte y hablarnos ya, pulsa aquí abajo:
+                            </p>
+
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <a id="whatsapp-direct-link" href="https://wa.me/34600123456" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-5 rounded-xl bg-brand-primary text-white font-semibold text-sm text-center hover:bg-brand-primaryDark transition-colors">
+                                    Abrir WhatsApp del taller
+                                </a>
+                                <button type="button" id="new-pickup-btn" class="py-3.5 px-5 rounded-xl bg-white border-2 border-brand-primary text-brand-primary font-semibold text-sm hover:bg-brand-secondary/50 transition-colors">
+                                    Otra recogida
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECCIÓN PREGUNTAS FRECUENTES (FAQ) ================= -->
+    <section id="faq" class="py-20 bg-brand-secondary/45 border-t border-brand-secondary">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-primary bg-white px-3.5 py-1.5 rounded-full">Resolvemos tus dudas</span>
+                <h2 class="font-serif text-3xl font-bold text-brand-primary mt-4">Preguntas frecuentes</h2>
+            </div>
+
+            <div class="space-y-3.5" id="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="rounded-2xl bg-white border border-brand-secondary overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-primary hover:bg-brand-secondary/20 transition-colors">
+                        <span>¿Necesito saber coser o tener máquina en casa?</span>
+                        <svg class="faq-icon w-5 h-5 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-brand-ink/80 leading-relaxed border-t border-brand-secondary/50 pt-3">
+                        Para nada. Casi todo el mundo que viene a nuestras primeras sesiones nunca había usado una máquina de coser. Empezamos con una práctica rápida en retales de prueba antes de tocar tu prenda y estamos encima de cada costura. Todo el material (máquinas, hilos, agujas, botones y relleno reciclado) está incluido, además de café e infusiones.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="rounded-2xl bg-white border border-brand-secondary overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-primary hover:bg-brand-secondary/20 transition-colors">
+                        <span>¿Y si me da miedo cortar una prenda irremplazable por si la estropeo?</span>
+                        <svg class="faq-icon w-5 h-5 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-brand-ink/80 leading-relaxed border-t border-brand-secondary/50 pt-3">
+                        Es lo más normal del mundo y por eso nunca cortas solo. Planchamos entretela estabilizadora por dentro en tejidos finos o elásticos (como pijamas de bebé o camisetas de punto) y marcamos y cortamos la prenda contigo paso a paso. Además, si nos pides recogida previa, la revisamos días antes para preparar el patrón a medida.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="rounded-2xl bg-white border border-brand-secondary overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-primary hover:bg-brand-secondary/20 transition-colors">
+                        <span>¿En qué zonas recogéis ropa gratis?</span>
+                        <svg class="faq-icon w-5 h-5 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-brand-ink/80 leading-relaxed border-t border-brand-secondary/50 pt-3">
+                        La recogida es <strong>totalmente gratuita</strong> en València ciudad y alrededores cercanos (Benimaclet, Algirós, Ruzafa, El Carmen, Campanar, Patraix, Alboraia y Burjassot) tanto si tienes plaza en un taller como si donas ropa en buen estado para nuestro archivo textil.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="rounded-2xl bg-white border border-brand-secondary overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-primary hover:bg-brand-secondary/20 transition-colors">
+                        <span>¿Puedo apuntarme si no tengo ninguna prenda especial para transformar?</span>
+                        <svg class="faq-icon w-5 h-5 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-brand-ink/80 leading-relaxed border-t border-brand-secondary/50 pt-3">
+                        ¡Claro! Gracias a la ropa que recogemos por los barrios tenemos estanterías llenas de telas lavadas y clasificadas (camisas de cuadros, panas suaves, vaqueros, lanas) para que combines texturas y te hagas tu peluche sin traer nada de casa.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-brand-primary text-white pt-16 pb-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <!-- Nuevo logotipo oso también en el pie de página -->
+                        <div class="w-11 h-11 rounded-2xl bg-white flex items-center justify-center p-1 shrink-0">
+                            <svg class="w-full h-full" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Oso Trapo & Ternura">
+                                <defs>
+                                    <clipPath id="footer-left-ear-clip">
+                                        <circle cx="46" cy="54" r="32"/>
+                                    </clipPath>
+                                    <clipPath id="footer-right-ear-clip">
+                                        <circle cx="154" cy="54" r="32"/>
+                                    </clipPath>
+                                </defs>
+                                <g clip-path="url(#footer-left-ear-clip)">
+                                    <circle cx="46" cy="54" r="32" fill="#163f7e"/>
+                                    <g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
+                                        <line x1="10" y1="40" x2="72" y2="14"/>
+                                        <line x1="14" y1="56" x2="80" y2="28"/>
+                                        <line x1="18" y1="72" x2="84" y2="44"/>
+                                        <line x1="26" y1="86" x2="86" y2="60"/>
+                                        <line x1="34" y1="16" x2="14" y2="78"/>
+                                        <line x1="50" y1="20" x2="28" y2="84"/>
+                                        <line x1="66" y1="24" x2="44" y2="88"/>
+                                        <line x1="80" y1="30" x2="60" y2="90"/>
+                                    </g>
+                                </g>
+                                <g clip-path="url(#footer-right-ear-clip)">
+                                    <circle cx="154" cy="54" r="32" fill="#163f7e"/>
+                                    <g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
+                                        <line x1="128" y1="14" x2="190" y2="40"/>
+                                        <line x1="120" y1="28" x2="186" y2="56"/>
+                                        <line x1="116" y1="44" x2="182" y2="72"/>
+                                        <line x1="114" y1="60" x2="174" y2="86"/>
+                                        <line x1="166" y1="16" x2="186" y2="78"/>
+                                        <line x1="150" y1="20" x2="172" y2="84"/>
+                                        <line x1="134" y1="24" x2="156" y2="88"/>
+                                        <line x1="120" y1="30" x2="140" y2="90"/>
+                                    </g>
+                                </g>
+                                <circle cx="100" cy="112" r="74" fill="#163f7e"/>
+                                <circle cx="65" cy="92" r="19" fill="#ffffff"/>
+                                <circle cx="59.5" cy="86.5" r="2.7" fill="#163f7e"/>
+                                <circle cx="70.5" cy="86.5" r="2.7" fill="#163f7e"/>
+                                <circle cx="59.5" cy="97.5" r="2.7" fill="#163f7e"/>
+                                <circle cx="70.5" cy="97.5" r="2.7" fill="#163f7e"/>
+                                <path d="M124 81L146 103M146 81L124 103" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+                                <ellipse cx="100" cy="142" rx="34" ry="27" fill="#ffffff"/>
+                                <ellipse cx="100" cy="133" rx="9" ry="6" fill="#163f7e"/>
+                                <path d="M100 138V151" stroke="#163f7e" stroke-width="4.5" stroke-linecap="round"/>
+                                <path d="M84 146C89 154 111 154 116 146" stroke="#163f7e" stroke-width="4.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="font-serif text-xl font-bold tracking-tight">Trapo & Ternura</span>
+                    </div>
+                    <p class="text-sm text-brand-secondary/90 leading-relaxed max-w-sm">
+                        Proyecto nacido en cuarto de Ingeniería Informática en València. Damos una segunda vida a prendas con historia mediante recogida en casa y talleres de costura en grupos reducidos.
+                    </p>
+                </div>
+
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-brand-secondary">Taller & Contacto directo</h4>
+                    <ul class="space-y-2 text-sm text-white/85">
+                        <li>Barrio de Benimaclet · València</li>
+                        <li>hola@trapoyternura.es</li>
+                        <li>
+                            <a href="https://wa.me/34600123456" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
+                                WhatsApp directo: +34 600 123 456
+                            </a>
+                        </li>
+                        <li>Martes a Sábado · 10:00 – 20:00</li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-brand-secondary">Navegación</h4>
+                    <ul class="space-y-2 text-sm text-white/85">
+                        <li><a href="#como-funciona" class="hover:text-white transition-colors">Cómo funciona</a></li>
+                        <li><a href="#fotos" class="hover:text-white transition-colors">Fotos de peluches</a></li>
+                        <li><a href="#sobre-nosotros" class="hover:text-white transition-colors">Sobre nosotros</a></li>
+                        <li><a href="#talleres" class="hover:text-white transition-colors">Próximos talleres</a></li>
+                        <li><a href="#recogida" class="hover:text-white transition-colors">Solicitar recogida</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">Preguntas frecuentes</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-secondary/80">
+                <p>© 2026 Trapo & Ternura · València.</p>
+                <p>Hecho entre clases, bobinas de hilo y prendas con recuerdos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL DE RESERVA DE TALLER ================= -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-ink/60 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modal-workshop-title">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-brand-secondary relative animate-fade-in max-h-[92vh] overflow-y-auto">
+            <button type="button" id="close-modal-btn" aria-label="Cerrar ventana" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-brand-secondary/60 text-brand-primary hover:bg-brand-secondary flex items-center justify-center transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <!-- Contenido Formulario de Reserva -->
+            <div id="booking-form-view">
+                <span id="modal-workshop-level" class="inline-block text-xs font-bold uppercase tracking-wider text-brand-primary bg-brand-secondary px-3 py-1 rounded-full mb-2">
+                    Iniciación
+                </span>
+                <h3 id="modal-workshop-title" class="font-serif text-2xl font-bold text-brand-primary pr-8">
+                    Título del Taller
+                </h3>
+                <p id="modal-workshop-meta" class="text-sm text-brand-ink/75 mt-1 mb-5">
+                    Fecha · Horario · Precio
+                </p>
+
+                <form id="booking-form" class="space-y-4" novalidate>
+                    <input type="hidden" id="booking-workshop-id">
+
+                    <div>
+                        <label for="book-name" class="block text-sm font-semibold text-brand-primary mb-1">Tu nombre y apellidos *</label>
+                        <input type="text" id="book-name" required placeholder="Ej. Carlos Navarro"
+                            class="w-full px-4 py-2.5 rounded-xl bg-brand-secondary/25 border border-brand-primary/20 text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="book-email" class="block text-sm font-semibold text-brand-primary mb-1">Correo electrónico *</label>
+                            <input type="email" id="book-email" required placeholder="tu@email.com"
+                                class="w-full px-4 py-2.5 rounded-xl bg-brand-secondary/25 border border-brand-primary/20 text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                        </div>
+                        <div>
+                            <label for="book-phone" class="block text-sm font-semibold text-brand-primary mb-1">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="book-phone" required placeholder="600 000 000"
+                                class="w-full px-4 py-2.5 rounded-xl bg-brand-secondary/25 border border-brand-primary/20 text-sm focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                        </div>
+                    </div>
+
+                    <div>
+                        <span class="block text-sm font-semibold text-brand-primary mb-1.5">¿Qué tela utilizarás en el taller? *</span>
+                        <div class="space-y-2">
+                            <label class="flex items-start gap-3 p-3 rounded-xl border border-brand-primary/20 bg-brand-secondary/20 cursor-pointer hover:bg-brand-secondary/40 transition-colors">
+                                <input type="radio" name="book-material" value="Traeré mi propia prenda especial" class="mt-1 accent-[#163f7e]" checked>
+                                <span class="text-xs sm:text-sm text-brand-ink">
+                                    <strong class="text-brand-primary block">Traeré mi propia prenda especial</strong>
+                                    (O solicitaré recogida gratuita previa para que la preparéis)
+                                </span>
+                            </label>
+                            <label class="flex items-start gap-3 p-3 rounded-xl border border-brand-primary/20 bg-brand-secondary/20 cursor-pointer hover:bg-brand-secondary/40 transition-colors">
+                                <input type="radio" name="book-material" value="Usaré telas del banco textil del taller" class="mt-1 accent-[#163f7e]">
+                                <span class="text-xs sm:text-sm text-brand-ink">
+                                    <strong class="text-brand-primary block">Usaré ropa recuperada del taller</strong>
+                                    (Sin coste adicional, amplio surtido higienizado)
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div id="booking-error" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-800 text-xs font-medium"></div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                        <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-brand-primary text-white font-semibold text-sm hover:bg-brand-primaryDark shadow-md transition-all">
+                            Confirmar reserva de plaza
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Vista de Confirmación de Reserva -->
+            <div id="booking-success-view" class="hidden text-center space-y-5 py-2">
+                <div class="w-16 h-16 rounded-2xl bg-brand-primary text-white flex items-center justify-center mx-auto shadow-md">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-primary/70">Plaza apuntada</span>
+                    <h3 class="font-serif text-2xl font-bold text-brand-primary mt-1">¡Nos vemos en el taller!</h3>
+                    <p id="booking-success-summary" class="text-sm text-brand-ink/80 mt-2 leading-relaxed"></p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-brand-secondary/50 text-left text-xs text-brand-ink/85 space-y-1.5">
+                    <p class="font-semibold text-brand-primary">¿Quieres que recojamos tu prenda antes del taller?</p>
+                    <p>Como ya tienes plaza reservada, puedes pedirnos ahora mismo que pasemos por tu casa sin coste.</p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                    <button type="button" id="go-to-pickup-btn" class="flex-1 py-3 px-4 rounded-xl bg-brand-secondary text-brand-primary font-semibold text-sm hover:bg-brand-secondary/80 transition-colors">
+                        Pedir recogida en casa
+                    </button>
+                    <button type="button" id="done-booking-btn" class="flex-1 py-3 px-4 rounded-xl bg-brand-primary text-white font-semibold text-sm hover:bg-brand-primaryDark transition-colors">
+                        Listo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL DETALLE DE FOTO (ANTES Y DESPUÉS) ================= -->
+    <div id="photo-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-ink/60 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="photo-modal-title">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-brand-secondary relative animate-fade-in">
+            <button type="button" id="close-photo-modal-btn" aria-label="Cerrar detalle de foto" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-brand-secondary/60 text-brand-primary hover:bg-brand-secondary flex items-center justify-center transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <span id="photo-modal-tag" class="inline-block text-xs font-bold uppercase tracking-wider text-brand-primary bg-brand-secondary px-3 py-1 rounded-full mb-2">
+                Prenda original
+            </span>
+            <h3 id="photo-modal-title" class="font-serif text-2xl font-bold text-brand-primary pr-8">
+                Nombre del peluche
+            </h3>
+
+            <div class="mt-5 space-y-4 text-sm">
+                <div class="p-4 rounded-2xl bg-brand-secondary/40 border border-brand-secondary">
+                    <p class="text-xs font-bold uppercase tracking-wider text-brand-primary/75 mb-1">Qué prenda era antes</p>
+                    <p id="photo-modal-before" class="text-brand-ink/85 leading-relaxed"></p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-white stitch-card">
+                    <p class="text-xs font-bold uppercase tracking-wider text-brand-primary/75 mb-1">Cómo lo cosimos en el taller</p>
+                    <p id="photo-modal-process" class="text-brand-ink/85 leading-relaxed"></p>
+                </div>
+
+                <div class="flex items-center justify-between text-xs text-brand-ink/70 pt-1">
+                    <span id="photo-modal-time">Tiempo de costura: ~3 horas</span>
+                    <span id="photo-modal-level" class="font-semibold text-brand-primary">Nivel: Iniciación</span>
+                </div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <a href="#talleres" onclick="closePhotoModal()" class="flex-1 text-center py-3 px-4 rounded-xl bg-brand-primary text-white font-semibold text-sm hover:bg-brand-primaryDark transition-colors">
+                    Hacer un modelo parecido
+                </a>
+                <button type="button" onclick="closePhotoModal()" class="py-3 px-5 rounded-xl bg-brand-secondary text-brand-primary font-semibold text-sm hover:bg-brand-secondary/80 transition-colors">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= JAVASCRIPT INTERACTIVO ================= -->
+    <script>
+        // Datos de la galería de fotos (antes y después)
+        const photosData = {
+            bruno: {
+                tag: 'Camisa de franela de cuadros',
+                title: 'Oso «Bruno» (32 cm)',
+                before: 'Una camisa de cuadros de franela que perteneció al abuelo de Marta y llevaba años doblada en una caja. Tenía los puños desgastados, pero el cuerpo de la tela estaba súper suave.',
+                process: 'Aprovechamos el delantero de la camisa para mantener el bolsillo original justo en la barriga del osito y usamos dos botones de la propia tapeta para coserle los ojos.',
+                time: 'Tiempo en taller: 3 horas',
+                level: 'Taller recomendado: Osito Recuerdo Clásico'
+            },
+            lula: {
+                tag: 'Pijama de algodón de bebé',
+                title: 'Conejo «Lula» (28 cm)',
+                before: 'El primer pijama de rayas azul claro y blanco de Leo, que ya se había quedado pequeño pero sus padres querían conservar como recuerdo en su habitación.',
+                process: 'Al ser punto de algodón fino y elástico, planchamos entretela suave por el interior antes de cortar para que no se deformara al rellenarlo. Con un retal extra hicimos el corazón del pecho.',
+                time: 'Tiempo en taller: 2 h 45 min',
+                level: 'Taller recomendado: Conejo Orejas Largas'
+            },
+            nube: {
+                tag: 'Vaqueros rotos + Camiseta marinera',
+                title: 'Ballena «Nube» (38 cm)',
+                before: 'Unos pantalones vaqueros desgastados recogidos en nuestra ruta semanal por Benimaclet combinados con una camiseta de rayas del banco textil del taller.',
+                process: 'Usamos la parte trasera de las perneras del vaquero para el lomo y la camiseta para la panza, dejando un pespunte blanco visto alrededor de toda la unión.',
+                time: 'Tiempo en taller: 2 h 30 min',
+                level: 'Taller recomendado: Ballena de Pana & Vaquero'
+            },
+            toby: {
+                tag: 'Jersey de lana encogido',
+                title: 'Perro «Toby» (30 cm)',
+                before: 'Un jersey de lana azul marino de Carlos que encogió tras un lavado accidental. Aunque ya no servía para vestir, el punto trenzado tenía una textura muy cálida.',
+                process: 'Estabilizamos el tejido de punto antes de pasar por la máquina de coser, aprovechamos el elástico del cuello para su collar y añadimos orejas de pana recuperada.',
+                time: 'Tiempo en taller: 3 h 30 min',
+                level: 'Taller recomendado: Perro Salchicha con Jersey'
+            }
+        };
+
+        const photoModal = document.getElementById('photo-modal');
+
+        window.openPhotoModal = function(key) {
+            const item = photosData[key];
+            if (!item) return;
+
+            document.getElementById('photo-modal-tag').textContent = item.tag;
+            document.getElementById('photo-modal-title').textContent = item.title;
+            document.getElementById('photo-modal-before').textContent = item.before;
+            document.getElementById('photo-modal-process').textContent = item.process;
+            document.getElementById('photo-modal-time').textContent = item.time;
+            document.getElementById('photo-modal-level').textContent = item.level;
+
+            photoModal.classList.remove('hidden');
+            photoModal.classList.add('flex');
+        };
+
+        window.closePhotoModal = function() {
+            photoModal.classList.add('hidden');
+            photoModal.classList.remove('flex');
+        };
+
+        document.getElementById('close-photo-modal-btn').addEventListener('click', closePhotoModal);
+        photoModal.addEventListener('click', (e) => {
+            if (e.target === photoModal) closePhotoModal();
+        });
+
+        // Datos iniciales de los talleres (grupos reducidos de 6 plazas)
+        const workshopsData = [
+            {
+                id: 'taller-1',
+                title: 'Osito Recuerdo Clásico',
+                level: 'Iniciación',
+                date: 'Sábado, 13 de diciembre',
+                time: '10:30 – 13:30 h',
+                location: 'Taller Benimaclet · València',
+                spots: 4,
+                maxSpots: 6,
+                price: '38 €',
+                description: 'Ideal para tu primera vez. Transforma una camisa, jersey fino o ropita de bebé en un osito suave con café e infusiones incluidos.'
+            },
+            {
+                id: 'taller-2',
+                title: 'Conejo Orejas Largas Patchwork',
+                level: 'Iniciación',
+                date: 'Miércoles, 17 de diciembre',
+                time: '17:30 – 20:30 h',
+                location: 'Taller Benimaclet · València',
+                spots: 5,
+                maxSpots: 6,
+                price: '38 €',
+                description: 'Combina dos o tres retales con historia (o nuestras panas y algodones recuperados) para coser un conejo único.'
+            },
+            {
+                id: 'taller-3',
+                title: 'Coser en Familia: Mini Mascota',
+                level: 'En Familia',
+                date: 'Sábado, 20 de diciembre',
+                time: '11:00 – 13:30 h',
+                location: 'Taller Benimaclet · València',
+                spots: 3,
+                maxSpots: 6,
+                price: '45 € (Adulto + Peques)',
+                description: 'Sesión compartida para crear juntos un peluche sencillo a partir de una camiseta favorita que ya quedó pequeña.'
+            },
+            {
+                id: 'taller-4',
+                title: 'Zorro Nórdico con Tejidos Gruesos',
+                level: 'Nivel Medio',
+                date: 'Sábado, 27 de diciembre',
+                time: '10:30 – 14:00 h',
+                location: 'Taller Benimaclet · València',
+                spots: 2,
+                maxSpots: 6,
+                price: '44 €',
+                description: 'Aprende a trabajar prendas con mayor cuerpo (abrigos, lana, vaquero) con acabados detallados y bordado facial.'
+            },
+            {
+                id: 'taller-5',
+                title: 'Ballena de Pana & Vaquero',
+                level: 'Iniciación',
+                date: 'Viernes, 2 de enero',
+                time: '17:00 – 20:00 h',
+                location: 'Taller Benimaclet · València',
+                spots: 4,
+                maxSpots: 6,
+                price: '36 €',
+                description: 'Un diseño envolvente y muy agradecido de coser aprovechando perneras de vaqueros viejos o camisas de pana.'
+            },
+            {
+                id: 'taller-6',
+                title: 'Perro Salchicha con Jersey de Punto',
+                level: 'Nivel Medio',
+                date: 'Sábado, 10 de enero',
+                time: '10:30 – 14:00 h',
+                location: 'Taller Benimaclet · València',
+                spots: 1,
+                maxSpots: 6,
+                price: '44 €',
+                description: 'Domina el estabilizado de prendas de punto o sudaderas queridas para dar forma a un divertido perro alargado.'
+            }
+        ];
+
+        let currentFilter = 'Todos';
+        const pickupHistory = [];
+
+        // Referencias DOM
+        const workshopsGrid = document.getElementById('workshops-grid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const bookingModal = document.getElementById('booking-modal');
+        const bookingFormView = document.getElementById('booking-form-view');
+        const bookingSuccessView = document.getElementById('booking-success-view');
+        const bookingForm = document.getElementById('booking-form');
+
+        // Renderizar tarjetas de talleres
+        function renderWorkshops() {
+            const filtered = currentFilter === 'Todos'
+                ? workshopsData
+                : workshopsData.filter(w => w.level === currentFilter);
+
+            workshopsGrid.innerHTML = filtered.map(workshop => {
+                const isSoldOut = workshop.spots === 0;
+                const isLowSpots = workshop.spots > 0 && workshop.spots <= 2;
+
+                return `
+                    <article class="bg-white rounded-3xl p-6 sm:p-7 border border-brand-secondary shadow-xs hover:shadow-md transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-secondary text-brand-primary">
+                                    ${workshop.level}
+                                </span>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full ${
+                                    isSoldOut
+                                        ? 'bg-red-100 text-red-800'
+                                        : isLowSpots
+                                            ? 'bg-amber-100 text-amber-900'
+                                            : 'bg-brand-primary/10 text-brand-primary'
+                                }">
+                                    ${isSoldOut ? 'Completo' : `${workshop.spots} ${workshop.spots === 1 ? 'plaza libre' : 'plazas libres'}`}
+                                </span>
+                            </div>
+
+                            <h3 class="font-serif text-xl font-bold text-brand-primary mb-2">${workshop.title}</h3>
+                            <p class="text-sm text-brand-ink/75 leading-relaxed mb-5">${workshop.description}</p>
+
+                            <div class="space-y-2 text-xs text-brand-ink/85 bg-brand-secondary/35 p-4 rounded-2xl mb-5">
+                                <div class="flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-brand-primary shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                    </svg>
+                                    <span class="font-medium">${workshop.date} · ${workshop.time}</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-brand-primary shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    </svg>
+                                    <span>${workshop.location}</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-brand-primary font-medium">
+                                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Trae tu prenda o usa telas del taller</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-brand-secondary flex items-center justify-between gap-4">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-brand-ink/60 block">Todo incluido</span>
+                                <span class="font-serif text-xl font-bold text-brand-primary">${workshop.price}</span>
+                            </div>
+                            <button
+                                type="button"
+                                onclick="openBookingModal('${workshop.id}')"
+                                ${isSoldOut ? 'disabled' : ''}
+                                class="px-5 py-3 rounded-xl text-sm font-semibold transition-all ${
+                                    isSoldOut
+                                        ? 'bg-brand-secondary text-brand-ink/40 cursor-not-allowed'
+                                        : 'bg-brand-primary text-white hover:bg-brand-primaryDark shadow-xs'
+                                }">
+                                ${isSoldOut ? 'Sin plazas' : 'Reservar plaza'}
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // Filtros de talleres
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                currentFilter = btn.dataset.filter;
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-brand-primary', 'text-white', 'shadow-xs');
+                    b.classList.add('bg-white', 'text-brand-primary');
+                });
+                btn.classList.remove('bg-white', 'text-brand-primary');
+                btn.classList.add('bg-brand-primary', 'text-white', 'shadow-xs');
+                renderWorkshops();
+            });
+        });
+
+        // Abrir Modal de Reserva
+        window.openBookingModal = function(workshopId) {
+            const workshop = workshopsData.find(w => w.id === workshopId);
+            if (!workshop || workshop.spots <= 0) return;
+
+            document.getElementById('booking-workshop-id').value = workshop.id;
+            document.getElementById('modal-workshop-level').textContent = workshop.level;
+            document.getElementById('modal-workshop-title').textContent = workshop.title;
+            document.getElementById('modal-workshop-meta').textContent = `${workshop.date} · ${workshop.time} · ${workshop.price}`;
+            document.getElementById('booking-error').classList.add('hidden');
+
+            bookingForm.reset();
+            bookingFormView.classList.remove('hidden');
+            bookingSuccessView.classList.add('hidden');
+
+            bookingModal.classList.remove('hidden');
+            bookingModal.classList.add('flex');
+        };
+
+        function closeBookingModal() {
+            bookingModal.classList.add('hidden');
+            bookingModal.classList.remove('flex');
+        }
+
+        document.getElementById('close-modal-btn').addEventListener('click', closeBookingModal);
+        document.getElementById('done-booking-btn').addEventListener('click', closeBookingModal);
+        bookingModal.addEventListener('click', (e) => {
+            if (e.target === bookingModal) closeBookingModal();
+        });
+
+        // Procesar Reserva de Plaza
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const workshopId = document.getElementById('booking-workshop-id').value;
+            const name = document.getElementById('book-name').value.trim();
+            const email = document.getElementById('book-email').value.trim();
+            const phone = document.getElementById('book-phone').value.trim();
+            const material = document.querySelector('input[name="book-material"]:checked').value;
+            const errorBox = document.getElementById('booking-error');
+
+            if (!name || !email || !email.includes('@') || !phone) {
+                errorBox.textContent = 'Por favor, completa tu nombre, un correo electrónico válido y tu teléfono de contacto.';
+                errorBox.classList.remove('hidden');
+                return;
+            }
+
+            const workshop = workshopsData.find(w => w.id === workshopId);
+            if (workshop && workshop.spots > 0) {
+                workshop.spots -= 1;
+                renderWorkshops();
+
+                document.getElementById('booking-success-summary').innerHTML = `
+                    Hemos apuntado 1 plaza para <strong>${name}</strong> en el taller <strong>${workshop.title}</strong> (${workshop.date}).<br>
+                    Modalidad textil: <em>${material}</em>.
+                `;
+
+                document.getElementById('pickup-name').value = name;
+                document.getElementById('pickup-phone').value = phone;
+
+                bookingFormView.classList.add('hidden');
+                bookingSuccessView.classList.remove('hidden');
+            }
+        });
+
+        // Botón directo desde confirmación de reserva hacia recogida a domicilio
+        document.getElementById('go-to-pickup-btn').addEventListener('click', () => {
+            closeBookingModal();
+            document.getElementById('recogida').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Configurar fecha mínima en el selector de recogida (mañana)
+        const pickupDateInput = document.getElementById('pickup-date');
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        pickupDateInput.min = tomorrow.toISOString().split('T')[0];
+        pickupDateInput.value = tomorrow.toISOString().split('T')[0];
+
+        // Formulario de Solicitud de Recogida a Domicilio
+        const pickupForm = document.getElementById('pickup-form');
+        const pickupConfirmation = document.getElementById('pickup-confirmation');
+        const pickupError = document.getElementById('pickup-error');
+
+        pickupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('pickup-name').value.trim();
+            const phone = document.getElementById('pickup-phone').value.trim();
+            const address = document.getElementById('pickup-address').value.trim();
+            const zip = document.getElementById('pickup-zip').value.trim();
+            const dateRaw = document.getElementById('pickup-date').value;
+            const slot = document.getElementById('pickup-slot').value;
+            const type = document.querySelector('input[name="pickup-type"]:checked').value;
+            const qty = document.getElementById('pickup-quantity').value;
+
+            if (!name || !phone || !address || !zip || zip.length < 5 || !dateRaw) {
+                pickupError.textContent = 'Por favor, rellena todos los campos obligatorios (incluido un código postal de 5 dígitos).';
+                pickupError.classList.remove('hidden');
+                return;
+            }
+
+            pickupError.classList.add('hidden');
+
+            const [year, month, day] = dateRaw.split('-');
+            const formattedDate = `${day}/${month}/${year}`;
+
+            document.getElementById('conf-name').textContent = name;
+            document.getElementById('conf-phone').textContent = phone;
+            document.getElementById('conf-address').textContent = `${address} (${zip})`;
+            document.getElementById('conf-datetime').textContent = `${formattedDate} · ${slot}`;
+            document.getElementById('conf-type').textContent = type;
+            document.getElementById('conf-qty').textContent = qty;
+
+            // Enlace pre-rellenado de WhatsApp para trato directo
+            const waText = encodeURIComponent(`Hola Trapo & Ternura! Soy ${name}. He pedido una recogida en ${address} (${zip}) para el ${formattedDate} (${slot}). Motivo: ${type}.`);
+            document.getElementById('whatsapp-direct-link').href = `https://wa.me/34600123456?text=${waText}`;
+
+            pickupHistory.unshift({
+                date: formattedDate,
+                slot,
+                type,
+                address: `${address} (${zip})`
+            });
+            updatePickupHistoryUI();
+
+            pickupForm.classList.add('hidden');
+            pickupConfirmation.classList.remove('hidden');
+        });
+
+        function updatePickupHistoryUI() {
+            const box = document.getElementById('pickup-history-box');
+            const list = document.getElementById('pickup-history-list');
+            const badge = document.getElementById('pickup-count-badge');
+
+            if (pickupHistory.length > 0) {
+                box.classList.remove('hidden');
+                badge.textContent = pickupHistory.length;
+                list.innerHTML = pickupHistory.map(item => `
+                    <div class="bg-white p-3 rounded-xl border border-brand-primary/15 text-xs">
+                        <div class="flex justify-between font-bold text-brand-primary">
+                            <span>${item.date}</span>
+                            <span>${item.slot.split(' ')[0]}</span>
+                        </div>
+                        <p class="text-brand-ink/80 mt-1">${item.type}</p>
+                        <p class="text-brand-ink/60 truncate">${item.address}</p>
+                    </div>
+                `).join('');
+            }
+        }
+
+        document.getElementById('new-pickup-btn').addEventListener('click', () => {
+            pickupConfirmation.classList.add('hidden');
+            pickupForm.classList.remove('hidden');
+        });
+
+        // Acordeón FAQ
+        document.querySelectorAll('.faq-trigger').forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const content = trigger.nextElementSibling;
+                const icon = trigger.querySelector('.faq-icon');
+                const isOpen = !content.classList.contains('hidden');
+
+                document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                document.querySelectorAll('.faq-icon').forEach(i => i.classList.remove('rotate-180'));
+
+                if (!isOpen) {
+                    content.classList.remove('hidden');
+                    icon.classList.add('rotate-180');
+                }
+            });
+        });
+
+        // Menú móvil
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Inicializar renderizado
+        renderWorkshops();
+    </script>
+</body>
+</html>
