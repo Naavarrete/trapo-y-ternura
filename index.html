@@ -7,7 +7,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -23,8 +23,8 @@
                         }
                     },
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        serif: ['Fraunces', 'serif'],
+                        sans: ['Nunito', 'sans-serif'],
+                        serif: ['Fredoka', 'cursive', 'sans-serif'],
                     }
                 }
             }
@@ -34,6 +34,10 @@
         /* Detalles sutiles de costura y animaciones suaves */
         .stitch-card {
             border: 1.5px dashed rgba(22, 63, 126, 0.28);
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Fredoka', cursive, sans-serif;
+            letter-spacing: -0.01em;
         }
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(8px); }
@@ -235,7 +239,7 @@
                                 <circle cx="238" cy="111" r="2.2" fill="#163f7e"/>
                                 <path d="M234 116C236 118 240 118 242 116" stroke="#163f7e" stroke-width="1.8" stroke-linecap="round"/>
                                 <path d="M238 139C238 139 231 134.5 231 130.5C231 128.5 232.6 127 234.5 127C235.8 127 237 127.8 238 129C239 127.8 240.2 127 241.5 127C243.4 127 245 128.5 245 130.5C245 134.5 238 139 238 139Z" fill="#163f7e"/>
-                                <text x="238" y="178" text-anchor="middle" fill="#163f7e" font-size="12" font-weight="600" font-family="Inter, sans-serif">Tu peluche único</text>
+                                <text x="238" y="178" text-anchor="middle" fill="#163f7e" font-size="12" font-weight="600" font-family="Nunito, sans-serif">Tu peluche único</text>
                             </svg>
 
                             <div class="mt-4 pt-4 border-t border-brand-primary/15 w-full flex items-center justify-between text-left">
@@ -1098,14 +1102,14 @@
                 Nombre del peluche
             </h3>
 
-            <!-- Imagen ampliada en el modal desde img/peluche-X.jpg -->
-            <div id="photo-modal-img-box" class="mt-4 rounded-2xl overflow-hidden border border-brand-secondary bg-brand-secondary/30 max-h-60 flex items-center justify-center">
+            <!-- Imagen ampliada en el modal desde img/peluche-X.jpg sin recortes -->
+            <div id="photo-modal-img-box" class="mt-4 rounded-2xl overflow-hidden border border-brand-secondary bg-[#d9dfe6]/35 p-3 sm:p-4 flex items-center justify-center">
                 <img
                     id="photo-modal-img"
                     src=""
                     alt=""
                     onerror="document.getElementById('photo-modal-img-box').style.display='none';"
-                    class="w-full h-56 object-cover"
+                    class="w-auto max-w-full max-h-[65vh] mx-auto object-contain rounded-xl"
                 >
             </div>
 
