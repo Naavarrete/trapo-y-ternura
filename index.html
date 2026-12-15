@@ -1212,79 +1212,79 @@
             if (e.target === photoModal) closePhotoModal();
         });
 
-        // Datos iniciales de los talleres (grupos reducidos de 6 plazas)
+        // Datos iniciales de los talleres (a partir del 22 de diciembre de 2026)
         const workshopsData = [
             {
                 id: 'taller-1',
-                title: 'Osito Recuerdo Clásico',
+                title: 'Tu primer oso desde cero — Edición Navidad',
                 level: 'Iniciación',
-                date: 'Sábado, 13 de diciembre',
+                date: 'Martes, 22 de diciembre de 2026',
+                time: '17:30 – 20:30 h',
+                location: 'Taller Benimaclet · València',
+                spots: 4,
+                maxSpots: 6,
+                price: '38 €',
+                description: 'Ideal para preparar un regalo único antes de Nochebuena. Transforma una camisa, jersey fino o ropita especial en un osito con café e infusiones incluidos.'
+            },
+            {
+                id: 'taller-2',
+                title: 'Peluche en familia: de pijama de bebé a recuerdo',
+                level: 'En Familia',
+                date: 'Sábado, 26 de diciembre de 2026',
+                time: '10:30 – 13:30 h',
+                location: 'Taller Benimaclet · València',
+                spots: 5,
+                maxSpots: 6,
+                price: '45 € (Adulto + Peques)',
+                description: 'Sesión compartida en vacaciones para dar una segunda vida a ese pijama o camiseta favorita que ya se quedó pequeña.'
+            },
+            {
+                id: 'taller-3',
+                title: 'Conejo con ropa y orejas articuladas',
+                level: 'Nivel Medio',
+                date: 'Martes, 29 de diciembre de 2026',
+                time: '17:00 – 20:30 h',
+                location: 'Taller Benimaclet · València',
+                spots: 3,
+                maxSpots: 6,
+                price: '42 €',
+                description: 'Combina dos o tres retales con historia (o nuestras panas y algodones recuperados) para coser un conejo articulado con peto.'
+            },
+            {
+                id: 'taller-4',
+                title: 'Ballena de retales vaqueros y camiseta',
+                level: 'Iniciación',
+                date: 'Sábado, 2 de enero de 2027',
                 time: '10:30 – 13:30 h',
                 location: 'Taller Benimaclet · València',
                 spots: 4,
                 maxSpots: 6,
-                price: '38 €',
-                description: 'Ideal para tu primera vez. Transforma una camisa, jersey fino o ropita de bebé en un osito suave con café e infusiones incluidos.'
+                price: '36 €',
+                description: 'Arranca el año cosiendo un diseño envolvente y muy agradecido aprovechando perneras de vaqueros viejos o camisas de pana.'
             },
             {
-                id: 'taller-2',
-                title: 'Conejo Orejas Largas Patchwork',
-                level: 'Iniciación',
-                date: 'Miércoles, 17 de diciembre',
-                time: '17:30 – 20:30 h',
-                location: 'Taller Benimaclet · València',
-                spots: 5,
-                maxSpots: 6,
-                price: '38 €',
-                description: 'Combina dos o tres retales con historia (o nuestras panas y algodones recuperados) para coser un conejo único.'
-            },
-            {
-                id: 'taller-3',
-                title: 'Coser en Familia: Mini Mascota',
-                level: 'En Familia',
-                date: 'Sábado, 20 de diciembre',
-                time: '11:00 – 13:30 h',
-                location: 'Taller Benimaclet · València',
-                spots: 3,
-                maxSpots: 6,
-                price: '45 € (Adulto + Peques)',
-                description: 'Sesión compartida para crear juntos un peluche sencillo a partir de una camiseta favorita que ya quedó pequeña.'
-            },
-            {
-                id: 'taller-4',
-                title: 'Zorro Nórdico con Tejidos Gruesos',
+                id: 'taller-5',
+                title: 'Perro o gato personalizado a partir de un jersey',
                 level: 'Nivel Medio',
-                date: 'Sábado, 27 de diciembre',
-                time: '10:30 – 14:00 h',
+                date: 'Sábado, 9 de enero de 2027',
+                time: '17:00 – 20:30 h',
                 location: 'Taller Benimaclet · València',
                 spots: 2,
                 maxSpots: 6,
                 price: '44 €',
-                description: 'Aprende a trabajar prendas con mayor cuerpo (abrigos, lana, vaquero) con acabados detallados y bordado facial.'
-            },
-            {
-                id: 'taller-5',
-                title: 'Ballena de Pana & Vaquero',
-                level: 'Iniciación',
-                date: 'Viernes, 2 de enero',
-                time: '17:00 – 20:00 h',
-                location: 'Taller Benimaclet · València',
-                spots: 4,
-                maxSpots: 6,
-                price: '36 €',
-                description: 'Un diseño envolvente y muy agradecido de coser aprovechando perneras de vaqueros viejos o camisas de pana.'
+                description: 'Domina el estabilizado de prendas de punto o sudaderas queridas para dar forma a tu propia mascota de tela.'
             },
             {
                 id: 'taller-6',
-                title: 'Perro Salchicha con Jersey de Punto',
-                level: 'Nivel Medio',
-                date: 'Sábado, 10 de enero',
-                time: '10:30 – 14:00 h',
+                title: 'Tarde de costura en pareja o en familia',
+                level: 'En Familia',
+                date: 'Domingo, 17 de enero de 2027',
+                time: '10:30 – 13:30 h',
                 location: 'Taller Benimaclet · València',
-                spots: 1,
+                spots: 4,
                 maxSpots: 6,
-                price: '44 €',
-                description: 'Domina el estabilizado de prendas de punto o sudaderas queridas para dar forma a un divertido perro alargado.'
+                price: '45 € (2 personas)',
+                description: 'Ven acompañado a pasar una mañana tranquila entre hilos, patrón a medida y merienda mientras creáis vuestro peluche desde cero.'
             }
         ];
 
